@@ -1,0 +1,62 @@
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1a1a1a; /* Dark background */
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.4s ease;
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+
+.bulb-box {
+    margin: 40px 0;
+}
+
+img {
+    width: 180px;
+    filter: grayscale(100%);
+    transition: all 0.3s ease;
+}
+
+
+.controls {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.on { background-color: #f1c40f; color: #000; }
+.off { background-color: #34495e; color: #fff; }
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.body-active {
+    background-color: #f39c12; /* Warm glow background */
+}
+
+.bulb-active {
+    filter: grayscale(0%) drop-shadow(0 0 40px #ffffff);
+    transform: scale(1.05);
+}
